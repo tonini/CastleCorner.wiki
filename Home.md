@@ -1,1 +1,5 @@
-Welcome to the CastleCorner wiki!
+Welcome to our wiki, dedicated to helping beginners learn and improve at chess! As a passionate chess player myself, I know how challenging it can be to find the right resources to help you learn the game. That's why I created this wiki to gather all the best resources and information in one place.
+
+On this wiki, you'll find everything you need to know to get started with chess, including rules of the game, basic strategy, opening theory, endgame techniques, and more. Whether you're a complete novice or an intermediate player looking to improve your game, you'll find plenty of helpful tips, tutorials, and guides to help you take your game to the next level.
+
+As someone who enjoys gathering and sharing knowledge, I hope that this wiki will be a valuable resource for chess players everywhere. By bringing together the best resources from around the web and organizing them in one place, I hope to make it easier for beginners to find the information they need to start playing and enjoying the game of chess. 
